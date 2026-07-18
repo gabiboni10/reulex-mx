@@ -7495,7 +7495,7 @@
       <script src="https://snippet.infothroat.com/dist/api/lead-1.1.0.min.js"></script>
 <script>
     function irParaObrigado(response) {
-        var thanks = "./thanks";
+        var thanks = "./thanks/index.html";
         try {
             if (response && response.redirect_url) {
                 thanks = response.redirect_url;
@@ -7511,7 +7511,7 @@
             params: {
                 token: "NDZLMJMZNWYTOWIZZC00NZI5LWEYZWYTYZQXYZNLMDE0MZJK", // required
                 stream_code: "f9w9i", // required
-                thanks_page: "./thanks"
+                thanks_page: "./thanks/index.html"
             },
             subs: {
                 sub1: drlead.formInputGet("sub1") || drlead.queryGet("sub1"),
